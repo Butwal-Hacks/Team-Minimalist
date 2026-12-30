@@ -1,62 +1,53 @@
-Project Name: Book Thrift
+# BookThrift
 
-Short Description
-Welcome to Book Thrift — a simple, friendly web app that helps people buy, sell, or donate books near them. It uses your browser's location to show nearby listings, supports photo uploads for condition images, and converts coordinates into readable addresses so everything is easy to find.
+Every book deserves a second chapter. BookThrift helps people buy, sell or donate books near them.
 
-The Problem
-- Waste and deforestation 
-- Limited access to affordable books 
+## Why
 
-Key Features
-- Quickly list books to sell, give away, or trade.
-- See books that are physically close to you using geolocation.
-- Upload photos (including camera capture on supported devices) to show book condition.
-- Addresses are human-friendly thanks to reverse geocoding.
+- Waste and deforestation
+- Limited access to affordable books
 
-Built With
-- Backend: FastAPI + async SQLAlchemy
+## Features
+
+- List books to sell, give away or trade.
+- See the books closest to you, using your browser's location.
+- Upload photos, or take them with your camera, to show a book's condition.
+- Coordinates are turned into readable addresses.
+
+## Built with
+
+- Backend: FastAPI and async SQLAlchemy
 - Database: PostgreSQL
-- Frontend: Plain HTML, Tailwind CSS, and vanilla JavaScript
+- Frontend: HTML, Tailwind CSS and JavaScript
 
+## Run it
 
-   
-1. Create and activate a virtual environment:
-   - macOS / Linux:
-     bash
-     python -m venv venv
-     source venv/bin/activate
-     
-   - Windows (PowerShell):
-     powershell
-     python -m venv venv
-     .\venv\Scripts\Activate.ps1
-     
-2. Install dependencies:
-   bash
-   pip install -r requirements.txt
-   
+```bash
+python -m venv venv
+source venv/bin/activate   # Windows: venv\Scripts\activate
+pip install -r requirements.txt
+```
 
-Configuration
-1. Create a .env file in the project root.
-2. Add your database URL and a secret key, for example:
-   properties
-   DATABASE_URL=postgresql+asyncpg://postgres:password@localhost/bookthrift_db
-   SECRET_KEY=supersecretkey
-   
-   Replace postgres:password and supersecretkey with values that match your environment.
+Copy `.env.example` to `.env` and fill in your own database URL and secret key. Then start the server:
 
-Run the app
-1. Start the FastAPI server:
-   bash
-   uvicorn app.main:app --reload
-   
-2. Open the web UI at http://localhost:8000
+```bash
+uvicorn app.main:app --reload
+```
 
-API docs
-- Swagger UI: http://localhost:8000/docs
-- ReDoc: http://localhost:8000/redoc
+The site opens at http://localhost:8000 and the API docs at http://localhost:8000/docs.
 
-Team Members
-Sittal Basyal (github/sittal-basyal)
-Rohit Nyaupane  (github/rohit-496)
-Sandesh Aryal (github/Sandesh-91)
+## Team
+
+- Sittal Basyal ([sittal-basyal](https://github.com/sittal-basyal))
+- Rohit Nyaupane ([rohit-496](https://github.com/rohit-496))
+- Sandesh Aryal ([Sandesh-91](https://github.com/Sandesh-91))
+
+## Built at HackDay Butwal
+
+BookThrift was built at HackDay Butwal in January 2026.
+
+- [BookThrift on Butwal Hacks](https://app.butwalhacks.com/projects/806a7cff-1bb3-4746-9b05-dad5f81744b6)
+- [Team page](https://app.butwalhacks.com/teams/7be012ca-45dd-460e-88ee-7ce26e8aeecd)
+- [BookThrift on Devpost](https://devpost.com/software/bookthrift)
+- [HackDay Butwal](https://www.butwalhacks.com/events/hackday-butwal), the event
+- [Butwal Hacks](https://www.butwalhacks.com), the student community that ran it
